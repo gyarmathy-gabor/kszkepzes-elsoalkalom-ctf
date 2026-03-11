@@ -1,0 +1,8 @@
+This is my final transmission. I have spent months inside KZSK, but I have been compromised.
+
+You may find flag1 after an easy nmap scan
+You only need google for flag3
+For flag4 and flag5 you need to use one tool after another.
+
+Revenge me..
+- Maxi
